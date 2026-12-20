@@ -1,1 +1,201 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OMNIVERA — A World of Meaning</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #101010;
+      color: #eee9df;
+      font-family: Georgia, serif;
+    }
+
+    header {
+      padding: 25px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #333;
+    }
+
+    .logo {
+      font-size: 25px;
+      letter-spacing: 4px;
+      color: #d5b786;
+    }
+
+    nav a {
+      color: #ccc;
+      text-decoration: none;
+      margin-left: 22px;
+      font-size: 14px;
+    }
+
+    .hero {
+      padding: 110px 8% 90px;
+      text-align: center;
+    }
+
+    .hero small {
+      color: #c49c63;
+      letter-spacing: 5px;
+    }
+
+    .hero h1 {
+      font-size: clamp(40px, 7vw, 76px);
+      margin: 30px 0;
+      font-weight: normal;
+    }
+
+    .hero p {
+      color: #aaa;
+      font-size: 17px;
+      line-height: 1.8;
+    }
+
+    .line {
+      width: 60px;
+      height: 2px;
+      background: #c49c63;
+      margin: 35px auto;
+    }
+
+    .section {
+      padding: 50px 8%;
+    }
+
+    .section h2 {
+      font-size: 30px;
+      margin-bottom: 30px;
+    }
+
+    .categories {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
+    }
+
+    .category {
+      background: #1b1b1b;
+      padding: 30px;
+      border: 1px solid #333;
+      transition: 0.3s;
+    }
+
+    .category:hover {
+      border-color: #c49c63;
+      transform: translateY(-4px);
+    }
+
+    .category h3 {
+      color: #d5b786;
+      margin-bottom: 12px;
+    }
+
+    .category p {
+      color: #999;
+      line-height: 1.6;
+      font-size: 14px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 35px;
+      border-top: 1px solid #333;
+      color: #888;
+      margin-top: 60px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">OMNIVERA.</div>
+
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#explore">Explore</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <small>EXPLORE · LEARN · DISCOVER</small>
+
+      <h1>One universe.<br>Endless meanings.</h1>
+
+      <p>
+        A place where knowledge meets curiosity,<br>
+        and every subject tells a different story.
+      </p>
+
+      <div class="line"></div>
+      <p>Science. History. Faith. Love. Humanity. Life.</p>
+    </section>
+
+    <section class="section" id="explore">
+      <h2>Explore the world</h2>
+
+      <div class="categories">
+
+        <div class="category">
+          <h3>Scientia</h3>
+          <p>Science, discoveries and the wonders of knowledge.</p>
+        </div>
+
+        <div class="category">
+          <h3>Historia</h3>
+          <p>History, civilizations and remarkable people.</p>
+        </div>
+
+        <div class="category">
+          <h3>Psychologia</h3>
+          <p>The human mind, emotions and behavior.</p>
+        </div>
+
+        <div class="category">
+          <h3>Fides</h3>
+          <p>Faith, spirituality and meaningful reflections.</p>
+        </div>
+
+        <div class="category">
+          <h3>Amor</h3>
+          <p>Love, relationships and the human heart.</p>
+        </div>
+
+        <div class="category">
+          <h3>Mundus</h3>
+          <p>Our planet, universe and everything beyond.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <h2>About OMNIVERA</h2>
+      <p style="color:#aaa; line-height:1.8;">
+        OMNIVERA is a space dedicated to exploring
+        knowledge, discovering meanings and understanding
+        the many dimensions of our world.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    OMNIVERA © 2026 · One universe. Endless meanings.
+  </footer>
+
+</body>
+</html>
+
